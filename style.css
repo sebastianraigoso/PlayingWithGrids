@@ -216,20 +216,20 @@ header {
 }
 
 .hero-headline {
-    --bg-image: url(/bbc/photo-1687754715959-41fed2161528.avif)
+    --bg-image: url(/bbc/img/photo-1687754715959-41fed2161528.avif)
 }
 
 .hero-subheadline-article1 {
-    --bg-image: url(/bbc/premium_photo-1670782711823-1c45c8524c76.avif);
+    --bg-image: url(/bbc/img/premium_photo-1670782711823-1c45c8524c76.avif);
 }
 .hero-subheadline-article2 {
-    --bg-image: url(/bbc/photo-1611694449252-02453c27856a.avif);
+    --bg-image: url(/bbc/img/photo-1611694449252-02453c27856a.avif);
 }
 .hero-subheadline-article3 {
-      --bg-image: url(/bbc/photo-1605565348518-bef3e7d6fed8.avif);
+      --bg-image: url(/bbc/img/photo-1605565348518-bef3e7d6fed8.avif);
 }
 .hero-subheadline-article4 {
-    --bg-image: url(/bbc/photo-1729977470192-897497d4b9e5.avif);
+    --bg-image: url(/bbc/img/photo-1729977470192-897497d4b9e5.avif);
 }
 
 .hero-subheadline-article1,
