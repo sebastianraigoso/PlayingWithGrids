@@ -1,4 +1,4 @@
-# PlayingWithGrids [English]
+# responsive-css-grid-layout [English]
 
 A small front-end practice project focused on **CSS Grid and Flexbox**.
 
@@ -12,7 +12,7 @@ This project is built with **HTML and CSS only**, vanilla/no frameworks, to bett
 
 -------------
 
-# PlayingWithGrids [Japanese]
+# responsive-css-grid-layout [Japanese]
 
 CSS Grid と Flexbox を練習するための小さなフロントエンドプロジェクトです。
 
@@ -23,3 +23,5 @@ CSS Grid と Flexbox を練習するための小さなフロントエンドプ�
 - 基本的なUI構成（ヘッダー、ヒーロー、ニュース）
 
 HTML と CSS のみを使用しています。
+
+※日本語の翻訳はAIのサポートを使用しています。
